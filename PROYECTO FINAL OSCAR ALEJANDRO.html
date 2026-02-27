@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>EF - Educación Física</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 10px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #1a252f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>EFácil</h1>
+    <p>Plataforma de estudio - Educación Física 2º Bachillerato</p>
+</header>
+
+<nav>
+    <a href="#condicion">Condición Física</a>
+    <a href="#deportes">Deportes</a>
+    <a href="#salud">Salud</a>
+    <a href="#test">Test</a>
+</nav>
+
+<section id="condicion">
+    <h2>1. Condición Física</h2>
+    <p>La condición física está formada por diferentes capacidades físicas básicas:</p>
+    <ul>
+        <li><strong>Fuerza:</strong> Capacidad de vencer una resistencia.</li>
+        <li><strong>Resistencia:</strong> Mantener un esfuerzo durante el tiempo.</li>
+        <li><strong>Velocidad:</strong> Realizar un movimiento en el menor tiempo posible.</li>
+        <li><strong>Flexibilidad:</strong> Amplitud de movimiento de las articulaciones.</li>
+    </ul>
+</section>
+
+<section id="deportes">
+    <h2>2. Deportes Colectivos</h2>
+    <p>En 2º de bachillerato hemos trabajado deportes como:</p>
+    <ul>
+        <li>Baloncesto: 5 jugadores por equipo.</li>
+        <li>Fútbol: 11 jugadores por equipo.</li>
+        <li>Balonmano: 7 jugadores por equipo.</li>
+    </ul>
+    <p>Es importante conocer las reglas básicas y la táctica.</p>
+</section>
+
+<section id="salud">
+    <h2>3. Actividad Física y Salud</h2>
+    <p>La actividad física regular ayuda a:</p>
+    <ul>
+        <li>Mejorar la salud cardiovascular</li>
+        <li>Reducir el estrés</li>
+        <li>Prevenir lesiones</li>
+        <li>Mejorar el bienestar general</li>
+    </ul>
+    <p>Se recomienda al menos 60 minutos de actividad física moderada al día.</p>
+</section>
+
+<section id="test">
+    <h2>4. Test de Repaso</h2>
+
+    <p><strong>1. ¿Cuál es una capacidad física básica?</strong></p>
+    <input type="radio" name="p1" value="a"> Coordinación<br>
+    <input type="radio" name="p1" value="b"> Fuerza<br>
+    <input type="radio" name="p1" value="c"> Táctica<br>
+
+    <p><strong>2. ¿Cuántos jugadores tiene un equipo de balonmano?</strong></p>
+    <input type="radio" name="p2" value="a"> 5<br>
+    <input type="radio" name="p2" value="b"> 7<br>
+    <input type="radio" name="p2" value="c"> 11<br>
+
+    <br>
+    <button onclick="corregir()">Corregir Test</button>
+
+    <p id="resultado"></p>
+</section>
+
+<footer>
+    <p>Proyecto Final - Educación Física</p>
+    <p>Óscar Álvarez Castro y Alejandro Baña Barcia</p>
+</footer>
+
+<script>
+    function corregir() {
+        let puntos = 0;
+
+        let p1 = document.querySelector('input[name="p1"]:checked');
+        let p2 = document.querySelector('input[name="p2"]:checked');
+
+        if (p1 && p1.value === "b") {
+            puntos++;
+        }
+
+        if (p2 && p2.value === "b") {
+            puntos++;
+        }
+
+        document.getElementById("resultado").innerHTML =
+            "Has obtenido " + puntos + " de 2 puntos.";
+    }
+</script>
+
+</body>
+</html>
